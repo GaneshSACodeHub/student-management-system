@@ -1,0 +1,13 @@
+# Backend
+student-management/target/
+
+# Frontend
+student-management-system/node_modules/
+student-management-system/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
